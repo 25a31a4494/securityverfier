@@ -1,5 +1,4 @@
-
-    from flask import Flask, render_template, request
+ from flask import Flask, render_template, request
 from werkzeug.security import generate_password_hash
 import sqlite3
 
